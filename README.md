@@ -15,10 +15,6 @@ Programador e Especialista em Cybersegurança com **3+ anos de experiência** em
 - ☁️ **Cloud Computing** - AWS (Certificado), Azure, Google Cloud, DigitalOcean
 - 🔍 **Web Scraping & Automação** - Selenium, Playwright, BeautifulSoup
 
-### 🎯 Atualmente
-
-- 💼 Buscando: **Backend Developer** | **Python Developer** | **Cloud Engineer** | **DevOps**
-- 🌍 **Aberto para relocação na Europa**
 - 🇧🇷 Brasil | 🇬🇧 Inglês (B1)
 
 ---
