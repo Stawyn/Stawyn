@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floppa API | Last.fm demo</title>
+<style>
+  :root { font: 16px system-ui, sans-serif; color: #203133; background: #edf4ef; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 800px; padding: clamp(24px, 7vw, 72px) 24px; margin: auto; }
+  h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 4rem); line-height: 1; letter-spacing: -.05em; }
+  p { line-height: 1.6; max-width: 50ch; }
+  .demo { background: white; padding: clamp(18px, 4vw, 30px); border: 1px solid #cad9d0;
+    border-radius: 16px; margin-top: 28px; }
+  .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; }
+  label { display: grid; gap: 6px; font-weight: 650; }
+  select, button { font: inherit; padding: .65rem .85rem; border: 1px solid #7b9389;
+    border-radius: 8px; background: white; color: inherit; }
+  button { background: #0b554a; color: white; border-color: #0b554a; cursor: pointer; }
+  :focus-visible { outline: 3px solid #257463; outline-offset: 3px; }
+  h2 { font-size: 1.05rem; margin: 23px 0 10px; }
+  pre { background: #142f2d; color: #e1f8e8; padding: 17px; border-radius: 9px;
+    overflow-x: auto; min-height: 7rem; }
+  output { display: block; font-size: .9rem; color: #3c554f; }
+</style>
+<main>
+  <h1>Floppa API</h1>
+  <p>Try the Last.fm response that the WhatsApp bot uses to display a track. The demo runs locally on sample data.</p>
+  <section class="demo" aria-label="API playground">
+    <form class="controls">
+      <label>Scenario
+        <select name="scenario">
+          <option value="recent">Track found</option>
+          <option value="empty">No listening history</option>
+          <option value="upstream-error">Last.fm unavailable</option>
+        </select>
+      </label>
+      <button type="submit">Run request</button>
+    </form>
+    <h2>Response</h2>
+    <output aria-live="polite"></output>
+    <pre><code></code></pre>
+  </section>
+</main>
+<script>
+  const form = document.querySelector('form');
+  const status = document.querySelector('output');
+  const responseBody = document.querySelector('code');
+  const runButton = form.querySelector('button');
+
+  async function runRequest() {
+    runButton.disabled = true;
+    const query = new URLSearchParams(new FormData(form));
+    status.textContent = 'Loading…';
+    responseBody.textContent = '';
+    try {
+      const response = await fetch('/fm/recent?' + query);
+      const body = await response.json();
+      status.textContent = 'HTTP ' + response.status;
+      responseBody.textContent = JSON.stringify(body, null, 2);
+    } catch {
+      status.textContent = 'The local demo server did not respond.';
+    } finally {
+      runButton.disabled = false;
+    }
+  }
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    runRequest();
+  });
+  runRequest();
+</script>
+</html>

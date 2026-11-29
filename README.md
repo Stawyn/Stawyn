@@ -1,15 +1,13 @@
 # Stawyn
 
-I build Python backends and tools that automate work. I'm looking for software development roles focused on APIs, integrations, and automation.
+I build Python APIs and workflow automation. I've worked on hospital queues, school enrollment software, and a tool that queues jobs for a laser-marking machine.
 
-## Projects
+## Selected work
 
-- **[Floppa API](https://github.com/Stawyn/Floppa-API)** — A Flask backend for a WhatsApp bot. It handles Last.fm account lookups, game alerts, and chat integrations behind one API.
-- **[Pax Universalis](https://github.com/Stawyn/pax-universalis)** — A playable grand strategy game on Roblox. The public repository is a project page.
-- **[Vulnix](https://github.com/Stawyn/Vulnix-App-raposaw)** — A Windows security assessment application with a Python/FastAPI backend and a Laravel/Livewire interface.
+| Project | What you can see |
+| --- | --- |
+| [Floppa API · Last.fm demo](examples/floppa-lastfm) | Run a local HTTP demo of the music lookup flow from my WhatsApp bot. Try a successful request, an empty history, and an upstream failure. The example includes tests and uses sample data. |
+| [Personal Finance · merged pull request](https://github.com/Bielango/personal-finance/pull/6) | Review my changes to filters and shared Expo components. The PR records the Android build and web checks. |
+| [Pax Universalis · playable game](https://github.com/Stawyn/pax-universalis) | Try a Roblox grand strategy game through the public project page. |
 
-## Contributions
-
-- **[Personal Finance · merged pull request](https://github.com/Bielango/personal-finance/pull/6)** — Standardized filters and shared components in an Expo app and brought balances and upcoming payments together on the mobile dashboard. The PR documents the Android build and web checks.
-
-I work mainly with Python, FastAPI, Flask, REST APIs, and SQL. I also enjoy building games.
+I’m interested in Python backend roles where I can build APIs, connect systems, and automate work.
