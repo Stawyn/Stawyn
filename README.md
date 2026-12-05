@@ -1,14 +1,21 @@
 # Stawyn
 
-I build Python APIs and workflow automation. I've worked on hospital queues, school enrollment software, and a tool that queues jobs for a laser-marking machine.
+**Software developer · Python backend, integrations, and workflow automation**
+
+I build APIs and interactive tools for workflows that need reliable data, clear failure handling, and practical user interfaces. My work includes healthcare queues, school enrollment, and job dispatch for a laser-marking machine.
 
 ## Selected work
 
-| Project | What you can see |
+| Project | Engineering evidence |
 | --- | --- |
-| [Floppa API · Last.fm demo](examples/floppa-lastfm) | Run a local HTTP demo of the music lookup flow from my WhatsApp bot. Try a successful request, an empty history, and an upstream failure. The example includes tests and uses sample data. |
-| [Vulnix · desktop security assessment](https://github.com/Stawyn/Vulnix-App-raposaw) | Explore a Windows app that connects a Python/FastAPI backend to a Laravel/Livewire interface for tracking findings and generating reports. |
-| [Personal Finance · merged pull request](https://github.com/Bielango/personal-finance/pull/6) | Review my changes to filters and shared Expo components. The PR records the Android build and web checks. |
-| [Pax Universalis · playable game](https://github.com/Stawyn/pax-universalis) | Try a Roblox grand strategy game through the public project page. |
+| [Floppa API · runnable example](https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm) | A Python HTTP integration with synthetic upstream responses and six tests covering success, empty history, and failure handling. |
+| [Pax Universalis](https://github.com/Stawyn/pax-universalis) | A playable Roblox grand-strategy simulation with province development, diplomacy, and army movement. |
+| [Vulnix](https://github.com/Stawyn/Vulnix-App-raposaw) | A Windows reporting application with a FastAPI backend, a Laravel/Livewire interface, and offline catalog regression checks. |
+| [Personal Finance · merged contribution](https://github.com/Bielango/personal-finance/pull/6) | My pull request covers Expo screen layouts, filters, and shared components. |
+| [RF-DETR object detection](https://github.com/Stawyn/Modelos-No-Big-Deal) | A computer-vision experiment with PyTorch, ONNX, and TensorRT artifacts and reported validation results. |
 
-I’m interested in Python backend roles where I can build APIs, connect systems, and automate work.
+<a href="https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm"><img src="assets/portfolio/lastfm-demo.png" width="360" alt="Floppa HTTP demo showing a successful request and its JSON response"></a>
+
+## Contact
+
+I’m open to backend and software engineering roles. [gratuito1221@gmail.com](mailto:gratuito1221@gmail.com)
