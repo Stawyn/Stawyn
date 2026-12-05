@@ -1,14 +1,19 @@
 # Stawyn
 
-I build Python APIs and workflow automation. I've worked on hospital queues, school enrollment software, and a tool that queues jobs for a laser-marking machine.
+I build Python APIs and workflow automation. My work includes healthcare queues, school enrollment, and job dispatch for a laser-marking machine.
 
 ## Selected work
 
-| Project | What you can see |
-| --- | --- |
-| [Floppa API · Last.fm demo](examples/floppa-lastfm) | Run a local HTTP demo of the music lookup flow from my WhatsApp bot. Try a successful request, an empty history, and an upstream failure. The example includes tests and uses sample data. |
-| [Vulnix · desktop security assessment](https://github.com/Stawyn/Vulnix-App-raposaw) | Explore a Windows app that connects a Python/FastAPI backend to a Laravel/Livewire interface for tracking findings and generating reports. |
-| [Personal Finance · merged pull request](https://github.com/Bielango/personal-finance/pull/6) | Review my changes to filters and shared Expo components. The PR records the Android build and web checks. |
-| [Pax Universalis · playable game](https://github.com/Stawyn/pax-universalis) | Try a Roblox grand strategy game through the public project page. |
+**[Floppa API · Last.fm demo](https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm)**<br>
+A runnable Python HTTP example with sample data and tests for successful requests, empty history, and upstream failures.
 
-I’m interested in Python backend roles where I can build APIs, connect systems, and automate work.
+**[Personal Finance · merged contribution](https://github.com/Bielango/personal-finance/pull/6)**<br>
+I updated filters, shared components, and screen layouts in the Expo app. The pull request shows the changes and validation notes.
+
+**[Pax Universalis](https://github.com/Stawyn/pax-universalis)**<br>
+A playable Roblox grand strategy game with province development and diplomacy.
+
+**[Vulnix](https://github.com/Stawyn/Vulnix-App-raposaw)**<br>
+A Windows desktop application with a FastAPI backend and a Laravel/Livewire interface for authorized security assessment and reporting.
+
+I’m open to backend and software engineering roles involving APIs, integrations, and automation.
