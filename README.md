@@ -1,19 +1,21 @@
 # Stawyn
 
-I build Python APIs and workflow automation. My work includes healthcare queues, school enrollment, and job dispatch for a laser-marking machine.
+**Software developer · Python backend and workflow automation**
 
-## Selected work
+I build HTTP APIs and integrations for workflows that need predictable data and clear failure handling. My work includes healthcare queues, school enrollment, and job dispatch for a laser-marking machine.
 
-**[Floppa API · Last.fm demo](https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm)**<br>
-A runnable Python HTTP example with sample data and tests for successful requests, empty history, and upstream failures.
+## Run a demo
 
-**[Personal Finance · merged contribution](https://github.com/Bielango/personal-finance/pull/6)**<br>
-I updated filters, shared components, and screen layouts in the Expo app. The pull request shows the changes and validation notes.
+[![Floppa demo showing a successful HTTP request and the JSON response](assets/portfolio/lastfm-demo.png)](https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm)
 
-**[Pax Universalis](https://github.com/Stawyn/pax-universalis)**<br>
-A playable Roblox grand strategy game with province development and diplomacy.
+**Floppa API** · Run the local Last.fm request flow with sample data. The demo includes six tests covering the response contract, empty history, and simulated upstream errors. [Run it and inspect the tests](https://github.com/Stawyn/Stawyn/tree/main/examples/floppa-lastfm).
 
-**[Vulnix](https://github.com/Stawyn/Vulnix-App-raposaw)**<br>
-A Windows desktop application with a FastAPI backend and a Laravel/Livewire interface for authorized security assessment and reporting.
+## Review my work
 
-I’m open to backend and software engineering roles involving APIs, integrations, and automation.
+| Project | Evidence |
+| --- | --- |
+| Personal Finance | [Merged Expo contribution](https://github.com/Bielango/personal-finance/pull/6) covering screen layouts, filters, and shared components. |
+| Vulnix | [Windows application](https://github.com/Stawyn/Vulnix-App-raposaw) with a FastAPI backend, a Laravel/Livewire UI, and offline catalog regression tests. |
+| Pax Universalis | [Playable Roblox strategy simulation](https://github.com/Stawyn/pax-universalis) with province development and diplomacy. |
+
+I’m open to software engineering roles in Python backend, integrations, and automation.
