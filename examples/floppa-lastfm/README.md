@@ -1,18 +1,27 @@
-# Floppa API · Last.fm demo
+![Last.fm · Offline Python demo for Floppa API](demo.svg)
 
-The Floppa WhatsApp bot uses a Python/Flask backend to look up music and return data it can turn into a chat reply. This stand-alone demo reconstructs that response flow with sample data. It uses the same response fields as the original API.
+Try the music lookup behind [Floppa API](https://github.com/Stawyn/Floppa-API) with sample data. The demo uses only the Python standard library, runs on your machine and never contacts WhatsApp or Last.fm.
 
-## Try it
+## Run it locally
 
-Use Python 3.10 or later. From this directory, run:
+With **Python 3.10+** installed, run these commands from the root of the [Stawyn repository](https://github.com/Stawyn/Stawyn).
 
 ```sh
+cd examples/floppa-lastfm
 python demo.py
 ```
 
-Open [the local demo](http://127.0.0.1:8000) and choose **Track found**, **No listening history**, or **Last.fm unavailable**. The page shows the HTTP status and JSON for each request.
+Open [127.0.0.1:8000](http://127.0.0.1:8000) and select a scenario. The page displays the HTTP status alongside the JSON response.
 
-You can also call the endpoint directly:
+| Scenario | Query | Expected result |
+| :--- | :--- | :--- |
+| Track found | `?scenario=recent` | **200** · Current track and play count |
+| No listening history | `?scenario=empty` | **404** · No recent track |
+| Last.fm unavailable | `?scenario=upstream-error` | **500** · Simulated service failure |
+
+## Inspect a response
+
+From a second terminal, request the sample track.
 
 ```sh
 curl "http://127.0.0.1:8000/fm/recent?scenario=recent"
@@ -29,16 +38,25 @@ curl "http://127.0.0.1:8000/fm/recent?scenario=recent"
 }
 ```
 
-## How it works
+[`demo.py`](demo.py) serves the local page and the sample responses. [`lastfm_response.py`](lastfm_response.py) converts the track metadata into the fields the bot expects.
 
-- The original Flask route resolves a bot user to a Last.fm profile, then looks up the latest track and its play count.
-- [`lastfm_response.py`](lastfm_response.py) shows the transformation from that track data to the JSON response.
-- [`demo.py`](demo.py) serves sample responses over local HTTP. The sample uses Python's standard library and needs no credentials or network access to Last.fm.
+## Run the six checks
 
-Run the [contract checks](tests/test_demo.py) with:
+From this directory, run the [test suite](tests/test_demo.py).
 
 ```sh
 python -m unittest discover -s tests -v
 ```
 
-The tests cover a successful lookup, missing history, a simulated upstream failure, an invalid scenario, defaults for missing metadata, and the HTML entry point.
+The tests cover the three scenarios, invalid input, missing metadata and the HTML page.
+
+<details>
+<summary><strong>Em português</strong></summary>
+
+A demonstração simula uma consulta ao Last.fm com dados fictícios e dispensa credenciais. Na pasta do exemplo, execute `python demo.py` e abra o endereço local indicado acima. A página permite comparar o retorno de uma consulta bem-sucedida, um histórico vazio e uma falha simulada do serviço.
+
+</details>
+
+---
+
+[← Back to the portfolio](https://github.com/Stawyn) · [LinkedIn](https://www.linkedin.com/in/joaovictorbrandini/)
